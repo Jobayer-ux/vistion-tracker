@@ -3,7 +3,7 @@
  * Plugin Name: Visitor Tracker & Social Proof Pro
  * Plugin URI: https://example.com/
  * Description: Tracks visitors, sends email alerts for new visitors, and shows a social proof popup.
- * Version:1.0.76
+ * Version:1.0.70
  * Author: md jobayer
  * License: GPL-2.0+
  */
@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Require the Plugin Update Checker library
-require_once plugin_dir_path( __FILE__ ) . 'plugin-update-checker/plugin-update-checker.php';
+require_once plugin_dir_path(__FILE__) . 'plugin-update-checker/plugin-update-checker.php';
 
 use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
 
@@ -32,7 +32,7 @@ if (!empty($saved_username) && !empty($saved_repo)) {
         __FILE__,
         'visitor-tracker-pro'
     );
-    
+
     $vtUpdateChecker->setBranch($saved_branch);
 }
 
